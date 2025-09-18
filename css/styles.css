@@ -1,0 +1,251 @@
+/* styles.css */
+:root {
+    --green: #8AA78D;
+    /* suave */
+    --beige: #D9B892;
+    /* neutro */
+    --yellow: #F4C77E;
+    /* cálido */
+    --pink: #F1C2D3;
+    /* acento */
+    --lilac: #CBB6E1;
+    /* acento */
+    --bg: #FEFEFE;
+    --text: #2C2C2C;
+    --muted: #6B6B6B;
+    --maxw: 1100px;
+}
+
+* {
+    box-sizing: border-box
+}
+
+html,
+body {
+    height: 100%
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    background: var(--bg);
+    color: var(--text);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    line-height: 1.45;
+}
+
+header {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.7));
+    padding: 22px 18px;
+    border-bottom: 1px solid #f0e7df;
+}
+
+.container {
+    max-width: var(--maxw);
+    margin: 0 auto;
+    padding: 0 18px;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 14px
+}
+
+.brand img {
+    height: 64px;
+    width: auto
+}
+
+.brand h1 {
+    font-family: 'Nunito', sans-serif;
+    margin: 0;
+    font-size: 20px;
+    color: var(--green)
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 18px;
+    align-items: center
+}
+
+nav a {
+    color: var(--muted);
+    text-decoration: none;
+    font-weight: 600
+}
+
+.cta {
+    background: var(--green);
+    color: white;
+    padding: 9px 14px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 700
+}
+
+/* HERO */
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 420px;
+    gap: 28px;
+    align-items: center;
+    padding: 48px 0
+}
+
+.hero .intro h2 {
+    font-family: 'Nunito', sans-serif;
+    font-size: 34px;
+    margin: 0 0 12px;
+    color: var(--text)
+}
+
+.hero p.lead {
+    margin: 0 0 18px;
+    color: var(--muted);
+    font-size: 18px
+}
+
+.hero .actions {
+    display: flex;
+    gap: 12px
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 16px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 700
+}
+
+.btn.secondary {
+    background: transparent;
+    border: 2px solid var(--green);
+    color: var(--green)
+}
+
+.card {
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 6px 18px rgba(30, 30, 30, 0.06);
+    padding: 18px
+}
+
+.hero-card .thumb {
+    height: 220px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--yellow), #fff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-weight: 700
+}
+
+/* SECTIONS */
+section {
+    padding: 42px 0
+}
+
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px
+}
+
+.service {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.85), transparent);
+    padding: 18px;
+    border-radius: 12px
+}
+
+.service h4 {
+    margin: 8px 0
+}
+
+.muted {
+    color: var(--muted)
+}
+
+/* ABOUT */
+.about {
+    display: flex;
+    gap: 22px;
+    align-items: center
+}
+
+.about img {
+    width: 280px;
+    height: auto;
+    border-radius: 12px;
+    object-fit: cover
+}
+
+/* CONTACT */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 380px;
+    gap: 18px
+}
+
+form label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ececec;
+    font-size: 15px
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical
+}
+
+footer {
+    border-top: 1px solid #f0e7df;
+    padding: 20px 0;
+    color: var(--muted)
+}
+
+/* Responsive */
+@media (max-width:900px) {
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .container {
+        padding: 0 14px
+    }
+
+    .grid-3 {
+        grid-template-columns: 1fr
+    }
+
+    .about {
+        flex-direction: column
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr
+    }
+}
